@@ -88,7 +88,6 @@
 (use-package magit)
 
 (use-package projectile
-  ;; CORRECTED: The mode is enabled in :config, not :init
   :config
   (projectile-mode +1)
   :bind (:map projectile-mode-map
@@ -96,3 +95,17 @@
 
 (use-package ess
   :mode ("\\.R\\'" . R-mode))
+
+
+;; =============================================================================
+;; 7. AI & COMPLETION TOOLS
+;; =============================================================================
+(use-package copilot
+  :ensure t
+  :hook (prog-mode . copilot-mode)
+  :bind (("C-c C-v" . copilot-complete)
+         ("C-c C-x" . copilot-accept-completion)
+         :map copilot-completion-map
+         ("<tab>" . copilot-accept-completion)
+         ("M-<tab>" . copilot-next-completion)
+         ("M-S-<tab>" . copilot-previous-completion)))
