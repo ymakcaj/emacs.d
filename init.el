@@ -109,3 +109,19 @@
          ("<tab>" . copilot-accept-completion)
          ("M-<tab>" . copilot-next-completion)
          ("M-S-<tab>" . copilot-previous-completion)))
+(custom-set-variables
+ ;; custom-set-variables was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(package-selected-packages
+   '(ess projectile magit jupyter blacken flycheck elpy conda doom-themes)))
+(custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ )
+
+
+;; to add - https://lwn.net/Articles/1001773/
